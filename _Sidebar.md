@@ -1,3 +1,4 @@
+* [Home](https://github.com/thibmo/kam_remake/wiki)
 * [AI](https://github.com/thibmo/kam_remake/wiki/AI)
 * [Campaigns](https://github.com/thibmo/kam_remake/wiki/Campaigns)
 * [Contributions](https://github.com/thibmo/kam_remake/wiki/Contributions)
