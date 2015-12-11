@@ -38,19 +38,31 @@ var
 begin
   // Snip
 end;
+
+//* Version: 1
+//* Yet another sample.
+//* It returns a string.
+function TForm1.Sample3: String;
+var
+  // Snip
+begin
+  // Snip
+end;
 ```
 
 The result of this will be:  
 ```
 | Version | Name | Description | Parameters and types | Returns |
 | ------- | ---- | ----------- | -------------------- | ------- |
-| 24 | Sample1 | Does some really awesome stuff.  It even supports multi-line descriptions. :D | `aString: String; aInt: Integer` | |
+| 24 | Sample1 | Does some really awesome stuff. It even supports multi-line descriptions. :D | `aString: String; aInt: Integer` | |
 | 4 | Sample2 | Another sample. | | |
+| 1 | Sample3 | Yet another sample. It returns a string. | | `String` |
 ```
 
 And look like this:
 
 | Version | Name | Description | Parameters and types | Returns |
 | ------- | ---- | ----------- | -------------------- | ------- |
-| 24 | Sample1 | Does some really awesome stuff.  It even supports multi-line descriptions. :D | `aString: String; aInt: Integer` | |
+| 24 | Sample1 | Does some really awesome stuff. It even supports multi-line descriptions. :D | `aString: String; aInt: Integer` | |
 | 4 | Sample2 | Another sample. | | |
+| 1 | Sample3 | Yet another sample. It returns a string. | | `String` |
