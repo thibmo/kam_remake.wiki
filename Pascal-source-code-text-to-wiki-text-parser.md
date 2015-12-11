@@ -52,4 +52,5 @@ And look like this:
 
 | Version | Name | Description | Parameters and types | Returns |
 | ------- | ---- | ----------- | -------------------- | ------- |
-| 24 | txtParser | Parses text into amazing wiki format. Now it even supports multi-line descriptions. :D | `aFile: String; aList: TStringList` | |
+| 24 | Sample1 | Does some really awesome stuff.  It even supports multi-line descriptions. :D | `aString: String; aInt: Integer` | |
+| 4 | Sample2 | Another sample. | | |
