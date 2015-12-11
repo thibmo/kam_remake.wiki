@@ -38,7 +38,8 @@ The result of this will be:
 | 24 | txtParser | Parses text into amazing wiki format. Now it even supports multi-line descriptions. :D | `aFile: String; aList: TStringList` | |
 ```
 
-And look like this:  
+And look like this:
+
 | Version | Name | Description | Parameters and types | Returns |
 | ------- | ---- | ----------- | -------------------- | ------- |
 | 24 | txtParser | Parses text into amazing wiki format. Now it even supports multi-line descriptions. :D | `aFile: String; aList: TStringList` | |
