@@ -13,17 +13,26 @@ The requirements are as follows:
     `procedure [ClassName].[ProcedureName]<([Parameters])>;`  
     or  
     `function [ClassName].[FunctionName]<([Parameters])>: [Result type];`  
-    **Note: Must be exact match, no spaces in front of the definition.**  
+    **Note: Must be exact match, no spaces in front of the definition, parameters are optional.**  
 
 Here is an example of how it should be done:  
 ```pascal
 //* Version: 24
-//* Parses text into amazing wiki format.
-//* Now it even supports multi-line descriptions. :D
+//* Does some really awesome stuff.
+//* It even supports multi-line descriptions. :D
 // hello
 //*tester
 // Tester //* di test
-procedure TForm1.txtParser(aFile: String; aList: TStringList);
+procedure TForm1.Sample1(aString: String; aInt: Integer);
+var
+  // Snip
+begin
+  // Snip
+end;
+
+//* Version: 4
+//* Another sample.
+procedure TForm1.Sample2;
 var
   // Snip
 begin
@@ -35,7 +44,8 @@ The result of this will be:
 ```
 | Version | Name | Description | Parameters and types | Returns |
 | ------- | ---- | ----------- | -------------------- | ------- |
-| 24 | txtParser | Parses text into amazing wiki format. Now it even supports multi-line descriptions. :D | `aFile: String; aList: TStringList` | |
+| 24 | Sample1 | Does some really awesome stuff.  It even supports multi-line descriptions. :D | `aString: String; aInt: Integer` | |
+| 4 | Sample2 | Another sample. | | |
 ```
 
 And look like this:
