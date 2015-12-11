@@ -1,4 +1,4 @@
-##How to format your code to work with this tool:##  
+##How to format your code to work with this tool
 The tool requires three specific lines to be present in the code to function.  
 Take note that the tool will ignore wrongly formatted code, as you will see in the example.  
 
