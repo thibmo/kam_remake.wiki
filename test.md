@@ -1,7 +1,34 @@
+##How to format your code to work with this tool:##  
+The tool requires three specific lines to be present in the code to function.  
+Take note that the tool will ignore wrongly formatted code, as you will see in the example.  
+
+The requirements are as follows:  
+* The first line should start with: `//* Version:`  
+    **Note: Must be exact match, no spaces in front of the definition.**  
+* Then you can add multiple lines to describe the procedure/function as long as it starts with: `//* `  
+    **Note: Must be exact match, no spaces in front of the definition, must end on a space.**  
+* Then you need to start with either one of these: `procedure ClassName.ProcedureName` or `function ClassName.FunctionName`  
+    **Note: Must be exact match, no spaces in front of the definition.**  
+
+Here is an example of how it should be done:  
+```pascal
+//* Version: 24
+//* Parses text into amazing wiki format.
+//* Now it even supports multi-line descriptions. :D
+// hello
+//*tester
+// Tester //* di test
+procedure TForm1.txtParser(aFile: String; aList: TStringList);
+var
+  // Snip
+begin
+  // Snip
+end;
+```
+
+The result of this will be:  
+```
 | Version | Name | Description | Parameters and types | Returns |
 | ------- | ---- | ----------- | -------------------- | ------- |
-| 2 | FormCreate | Runs on form creation to initialize everything. | `Sender: TObject` | |
-| 23 | txtParser | Parses text into amazing wiki format | `aFile: String; aList: TStringList` | |
-| 4 | btnMenuOpenClick | To open the "open file"-dialog | `Sender: TObject` | |
-| 4 | btnMenuSaveClick | To open the "save file"-dialog | `Sender: TObject` | |
-| 1 | btnMenuExitClick | To close the application | `Sender: TObject` | |
+| 24 | txtParser | Parses text into amazing wiki format. Now it even supports multi-line descriptions. :D | `aFile: String; aList: TStringList` | |
+```
