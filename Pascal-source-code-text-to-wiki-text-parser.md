@@ -3,13 +3,13 @@ The tool requires three specific lines to be present in the code to function.
 Take note that the tool will ignore wrongly formatted code, as you will see in the example.  
 
 The requirements are as follows:  
-* The first line should start with: 
+* The first line should start with:  
     `//* Version:`  
     **Note: Must be exact match, no spaces in front of the definition.**  
-* Then you can add multiple lines to describe the procedure/function as long as it starts with: 
+* Then you can add multiple lines to describe the procedure/function as long as it starts with:  
     `//* `  
     **Note: Must be exact match, no spaces in front of the definition, must end on a space.**  
-* Then you need to start with either one of these: 
+* Then you need to start with either one of these:  
     `procedure ClassName.ProcedureName` or `function ClassName.FunctionName`  
     **Note: Must be exact match, no spaces in front of the definition.**  
 
