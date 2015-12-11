@@ -10,7 +10,7 @@ The requirements are as follows:
     `//* `  
     **Note: Must be exact match, no spaces in front of the definition, must end on a space.**  
 * Then you need to start with either one of these:  
-    `procedure [ClassName].[ProcedureName]<[Parameters]>;`  
+    `procedure [ClassName].[ProcedureName]<([Parameters])>;`  
     or  
     `function [ClassName].[FunctionName]<([Parameters])>: [Result type];`  
     **Note: Must be exact match, no spaces in front of the definition.**  
