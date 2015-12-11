@@ -67,3 +67,6 @@ And look like this:
 | 24 | Sample1 | Does some really awesome stuff. It even supports multi-line descriptions. :D | `aString: String; aInt: Integer` | |
 | 4 | Sample2 | Another sample. | | |
 | 1 | Sample3 | Yet another sample. It returns a string. | | `String` |
+
+An image if how the GUI will look like after scanning a file (the text box is set to read-only):  
+![Preview of the parser](http://i.imgur.com/FGQ2hSV.png)
