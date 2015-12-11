@@ -23,6 +23,7 @@ Here is an example of how it should be done:
 // hello
 //*tester
 // Tester //* di test
+
 procedure TForm1.Sample1(aString: String; aInt: Integer);
 var
   // Snip
