@@ -9,4 +9,4 @@
 * [Modding Graphics](https://github.com/thibmo/kam_remake/wiki/Modding-graphics)
 * [Project Compilation](https://github.com/thibmo/kam_remake/wiki/ProjectCompilation)
 * [Text Color](https://github.com/thibmo/kam_remake/wiki/TextColor)
-* [Code parser](https://github.com/thibmo/kam_remake/wiki/Pascal-source-code-text-to-wiki-text-parser)
+* [Code Parser](https://github.com/thibmo/kam_remake/wiki/Pascal-source-code-text-to-wiki-text-parser)
