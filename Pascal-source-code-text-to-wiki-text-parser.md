@@ -10,7 +10,9 @@ The requirements are as follows:
     `//* `  
     **Note: Must be exact match, no spaces in front of the definition, must end on a space.**  
 * Then you need to start with either one of these:  
-    `procedure ClassName.ProcedureName` or `function ClassName.FunctionName`  
+    `procedure ClassName.ProcedureName`  
+    or  
+    `function ClassName.FunctionName`  
     **Note: Must be exact match, no spaces in front of the definition.**  
 
 Here is an example of how it should be done:  
