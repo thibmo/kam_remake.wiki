@@ -69,4 +69,4 @@ And look like this:
 | 1 | Sample3 | Yet another sample. It returns a string. | | `String` |
 
 An image if how the GUI will look like after scanning a file (the text box is set to read-only):  
-![Preview of the parser](http://i.imgur.com/FGQ2hSV.png)
+![Preview of the parser](http://i.imgur.com/8UzvVpi.png)
