@@ -82,29 +82,29 @@ The data can then be accessed and modified with the global variable `CampaignDat
  * **Language reference**: http://www.delphibasics.co.uk/ (note: our scripts don't have all the features of Delphi, but this is still a useful reference)
 
 
-#####Events
+####Events
 
 | Version | Name | Description | Parameters and types | Returns |
 | ------- | ---- | ----------- | -------------------- | ------- |
-| 6570 | OnBeacon | Occurs when a player places a beacon on the map. | `aPlayer: TKMHandIndex; aX, aY: Word` | |
-| 6216 | OnMarketTrade | Occurs when a trade happens in a market (at the moment when resources are exchanged by serfs). | `aMarket: TKMHouse; aFrom, aTo: TWareType` | |
+| 6570 | OnBeacon | Occurs when a player places a beacon on the map. | 1 - aPlayer: TKMHandIndex <br> 2 - aX: Word <br> 3 - aY: Word | |
+| 6216 | OnMarketTrade | Occurs when a trade happens in a market (at the moment when resources are exchanged by serfs). | 1 - aMarket: TKMHouse <br> 2 - aFrom: TWareType <br> 3 - aTo: TWareType | |
 | 5057 | OnMissionStart | Occurs immediately after the mission is loaded. | | |
 | 5057 | OnTick | Occurs every game logic update. | | |
-| 5057 | OnHouseBuilt | Occurs when player has built a house. | `aHouse: TKMHouse` | |
-| 5882 | OnHouseDamaged | Occurs when a house is damaged by the enemy soldier. !AttackerIndex is -1 the house was damaged some other way, such as from Actions.!HouseAddDamage. | `aHouse: TKMHouse; aAttacker: TKMUnit` | |
-| 5407 | OnHouseDestroyed | Occurs when a house is destroyed. If !DestroyerIndex is -1 the house was destroyed some other way, such as from Actions.!HouseDestroy. If !DestroyerIndex is the same as the house owner (States.!HouseOwner), the house was demolished by the player who owns it. Otherwise it was destroyed by an enemy. Called just before the house is destroyed so HouseID is usable only during this event, and the area occupied by the house is still unusable. | `aHouse: TKMHouse; aDestroyerIndex: TKMHandIndex` | |
-| 6114 | OnHouseAfterDestroyed | Occurs after a house is destroyed and has been completely removed from the game, meaning the area it previously occupied can be used. If you need more information about the house use the !OnHouseDestroyed event. | `aHouseType: THouseType; aOwner: TKMHandIndex; aX, aY: Word` | |
-| 5871 | OnHousePlanPlaced | Occurs when player has placed a house plan. | `aPlayer: TKMHandIndex; aX, aY: Word; aType: THouseType` | |
-| 6298 | OnHousePlanRemoved | Occurs when player has removed a house plan. | `aPlayer: TKMHandIndex; aX, aY: Word; aType: THouseType` | |
-| 6220 | OnGroupHungry | Occurs when the player would be shown a message about a group being hungry (when they first get hungry, then every 4 minutes after that if there are still hungry group members). Occurs regardless of whether the group has hunger messages enabled or not. | `aGroup: TKMUnitGroup` | |
-| 5407 | OnUnitDied | Occurs when a unit dies. If !KillerIndex is -1 the unit died from another cause such as hunger or Actions.!UnitKill. Called just before the unit is killed so UnitID is usable only during this event, and the tile occupied by the unit is still taken. | `aUnit: TKMUnit; aKillerOwner: TKMHandIndex` | |
-| 6114 | OnUnitAfterDied | Occurs after a unit has died and has been completely removed from the game, meaning the tile it previously occupied can be used. If you need more information about the unit use the !OnUnitDied event. Note: Because units have a death animation there is a delay of several ticks between !OnUnitDied and !OnUnitAfterDied. | `aUnitType: TUnitType; aOwner: TKMHandIndex; aX, aY: Word` | |
-| 6587 | OnUnitAttacked | Happens when a unit is attacked (shot at by archers or hit in melee). Attacker is always a warrior (could be archer or melee). This event will occur very frequently during battles. | `aUnit, aAttacker: TKMUnit` | |
-| 5057 | OnUnitTrained | Occurs when player trains a unit. | `aUnit: TKMUnit` | |
-| 5884 | OnUnitWounded | Happens when unit is wounded. Attacker can be a warrior, recruit in tower or unknown (-1). | `aUnit, aAttacker: TKMUnit` | |
-| 5057 | OnWarriorEquipped | Occurs when player equips a warrior. | `aUnit: TKMUnit; aGroup: TKMUnitGroup` | |
-| 5057 | OnPlayerDefeated | Occurs when certain player has been defeated. Defeat conditions are checked separately by Player AI. | `aPlayer: TKMHandIndex` | |
-| 5057 | OnPlayerVictory | Occurs when certain player is declared victorious. Victory conditions are checked separately by Player AI. | `aPlayer: TKMHandIndex` | |
+| 5057 | OnHouseBuilt | Occurs when player has built a house. | 1 - aHouse: TKMHouse | |
+| 5882 | OnHouseDamaged | Occurs when a house is damaged by the enemy soldier. !AttackerIndex is -1 the house was damaged some other way, such as from Actions.!HouseAddDamage. | 1 - aHouse: TKMHouse <br> 2 - aAttacker: TKMUnit | |
+| 5407 | OnHouseDestroyed | Occurs when a house is destroyed. If !DestroyerIndex is -1 the house was destroyed some other way, such as from Actions.!HouseDestroy. If !DestroyerIndex is the same as the house owner (States.!HouseOwner), the house was demolished by the player who owns it. Otherwise it was destroyed by an enemy. Called just before the house is destroyed so HouseID is usable only during this event, and the area occupied by the house is still unusable. | 1 - aHouse: TKMHouse <br> 2 - aDestroyerIndex: TKMHandIndex | |
+| 6114 | OnHouseAfterDestroyed | Occurs after a house is destroyed and has been completely removed from the game, meaning the area it previously occupied can be used. If you need more information about the house use the !OnHouseDestroyed event. | 1 - aHouseType: THouseType <br> 2 - aOwner: TKMHandIndex <br> 3 - aX: Word <br> 4 - aY: Word | |
+| 5871 | OnHousePlanPlaced | Occurs when player has placed a house plan. | 1 - aPlayer: TKMHandIndex <br> 2 - aX: Word <br> 3 - aY: Word <br> 4 - aType: THouseType | |
+| 6298 | OnHousePlanRemoved | Occurs when player has removed a house plan. | 1 - aPlayer: TKMHandIndex <br> 2 - aX: Word <br> 3 - aY: Word <br> 4 - aType: THouseType | |
+| 6220 | OnGroupHungry | Occurs when the player would be shown a message about a group being hungry (when they first get hungry, then every 4 minutes after that if there are still hungry group members). Occurs regardless of whether the group has hunger messages enabled or not. | 1 - aGroup: TKMUnitGroup | |
+| 5407 | OnUnitDied | Occurs when a unit dies. If !KillerIndex is -1 the unit died from another cause such as hunger or Actions.!UnitKill. Called just before the unit is killed so UnitID is usable only during this event, and the tile occupied by the unit is still taken. | 1 - aUnit: TKMUnit <br> 2 - aKillerOwner: TKMHandIndex | |
+| 6114 | OnUnitAfterDied | Occurs after a unit has died and has been completely removed from the game, meaning the tile it previously occupied can be used. If you need more information about the unit use the !OnUnitDied event. Note: Because units have a death animation there is a delay of several ticks between !OnUnitDied and !OnUnitAfterDied. | 1 - aUnitType: TUnitType <br> 2 - aOwner: TKMHandIndex <br> 3 - aX: Word <br> 4 - aY: Word | |
+| 6587 | OnUnitAttacked | Happens when a unit is attacked (shot at by archers or hit in melee). Attacker is always a warrior (could be archer or melee). This event will occur very frequently during battles. | 1 - aUnit: TKMUnit <br> 2 - aAttacker: TKMUnit | |
+| 5057 | OnUnitTrained | Occurs when player trains a unit. | 1 - aUnit: TKMUnit | |
+| 5884 | OnUnitWounded | Happens when unit is wounded. Attacker can be a warrior, recruit in tower or unknown (-1). | 1 - aUnit: TKMUnit <br> 2 - aAttacker: TKMUnit | |
+| 5057 | OnWarriorEquipped | Occurs when player equips a warrior. | 1 - aUnit: TKMUnit <br> 2 - aGroup: TKMUnitGroup | |
+| 5057 | OnPlayerDefeated | Occurs when certain player has been defeated. Defeat conditions are checked separately by Player AI. | 1 - aPlayer: TKMHandIndex | |
+| 5057 | OnPlayerVictory | Occurs when certain player is declared victorious. Victory conditions are checked separately by Player AI. | 1 - aPlayer: TKMHandIndex | |
 Events are written in a form **procedure EVENT_NAME(EVENT_PARAMETERS);** like so:
 
     procedure OnHouseBuilt(aHouseID: Integer);
